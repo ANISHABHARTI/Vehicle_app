@@ -1,0 +1,12 @@
+{
+  "users": [
+    { "email": "user1@example.com", "password": "123456" },
+    { "email": "user2@example.com", "password": "abcdef" }
+  ],
+  "dashboardData": [
+    { "vehicleName": "Car A", "status": "Active", "usage": "1200" },
+    { "vehicleName": "Car B", "status": "Inactive", "usage": "900" },
+    { "vehicleName": "Car C", "status": "Active", "usage": "1500" },
+    { "vehicleName": "Car D", "status": "Inactive", "usage": "700" }
+  ]
+}
